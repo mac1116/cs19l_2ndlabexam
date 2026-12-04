@@ -1,0 +1,58 @@
+SAFE STATE
+
+=== CPU Scheduling and Banker's Algorithm ===
+1. First Come First Serve (FCFS)
+2. Round Robin (RR)
+3. Banker's Algorithm
+4. Exit
+Choose an option: 3
+Number of processes: 5
+Number of resources: 3
+Enter Allocation matrix (space-separated values):
+P0: 0 1 0
+P1: 2 0 0
+P2: 3 0 2
+P3: 2 1 1 
+P4: 0 0 2
+Enter Maximum matrix (space-separated values):
+P0: 7 5 3
+P1: 3 2 2 
+P2: 9 0 2
+P3: 2 2 2
+P4: 4 3 3 
+Available resources: 3 3 2
+
+Need Matrix:
+P0: [7, 4, 3]
+P1: [1, 2, 2]
+P2: [6, 0, 0]
+P3: [0, 1, 1]
+P4: [4, 3, 1]
+
+System is in a Safe State.
+Safe Sequence: P1 → P3 → P4 → P0 → P2
+
+UNSAFE STATE
+
+=== CPU Scheduling and Banker's Algorithm ===
+1. First Come First Serve (FCFS)
+2. Round Robin (RR)
+3. Banker's Algorithm
+4. Exit
+Choose an option: 3
+Number of processes: 2
+Number of resources: 1
+Enter Allocation matrix (space-separated values):
+P0: 1
+P1: 1
+Enter Maximum matrix (space-separated values):
+P0: 2
+P1: 2
+Available resources: 0
+
+Need Matrix:
+P0: [1]
+P1: [1]
+
+System is in an Unsafe State.
+No safe sequence exists.
